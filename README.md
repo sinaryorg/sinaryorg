@@ -54,6 +54,7 @@ High-performance, driverless Windows media engines built in pure Rust with PyO3 
 |:---:|:---:|:---|:---:|:---:|
 | 🔊 | **[WinAudio](https://github.com/sinaryorg/winaudio)** | Modern per-process Windows audio capture, monitoring, DSP, and WASAPI loopback routing in Rust (zero virtual audio cables or drivers). Features process tree resolution, exclusion mode, and real-time MMCSS scheduling. | **Windows / Rust / Python** | [GitHub](https://github.com/sinaryorg/winaudio) · [PyPI](https://pypi.org/project/sinary-winaudio/) · [Crates.io](https://crates.io/crates/winaudio-core) |
 | 🎥 | **[WinVideo](https://github.com/sinaryorg/winvideo)** | Modern, driverless Windows screen and per-window video capture engine in pure Rust (WGC & Direct3D 11). Zero-copy GPU memory extraction at 60–120+ FPS, built-in MFT hardware MP4 encoding, and zero-copy NumPy streaming for AI vision. Companion to WinAudio. | **Windows / Rust / Python** | [GitHub](https://github.com/sinaryorg/winvideo) · [PyPI](https://pypi.org/project/sinary-winvideo/) · [Crates.io](https://crates.io/crates/winvideo-core) |
+| 📋 | **[WinTask](https://github.com/sinaryorg/wintask)** | Modern, high-performance Windows Task Manager, process diagnostics engine, and interactive terminal dashboard by SINARY™, written in Rust. | **Windows / Rust** | [GitHub](https://github.com/sinaryorg/wintask) |
 
 ```powershell
 # --- WinAudio Installation ---
@@ -93,8 +94,8 @@ cargo install winvideo-cli              # Rust binary
 |:---:|:---:|:---:|:---:|:---:|
 | **Kagaz** | **MetalOBS** | **WinAudio** (Rust) | **AutoBookmark** | **The Lighthouse Keeper** |
 | **Remine Me** | **Stream Notifier** | **WinVideo** (Rust) | **PeekLink** | |
-| | **Helper Add-on** | **Riff** | **Brass Browser** | |
-| | | | **TheaterSplit** | | | |
+| | **Helper Add-on** | **WinTask** (Rust) | **Brass Browser** | |
+| | **Riff** | **TheaterSplit** | | | |
 
 ---
 
