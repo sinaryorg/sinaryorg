@@ -95,7 +95,7 @@ cargo install winvideo-cli              # Rust binary
 | **Kagaz** | **MetalOBS** | **WinAudio** (Rust) | **AutoBookmark** | **The Lighthouse Keeper** |
 | **Remine Me** | **Stream Notifier** | **WinVideo** (Rust) | **PeekLink** | |
 | | **Helper Add-on** | **WinTask** (Rust) | **Brass Browser** | |
-| | **Riff** | **TheaterSplit** | | | |
+| | | **Riff** | **TheaterSplit** | | |
 
 ---
 
